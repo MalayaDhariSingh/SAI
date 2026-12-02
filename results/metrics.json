@@ -1,0 +1,211 @@
+{
+  "dataset_runs": 5000,
+  "split_counts": {
+    "train": 2788,
+    "val": 398,
+    "calibration": 398,
+    "test": 400,
+    "ood": 1016
+  },
+  "conformal_prediction_intervals": {
+    "nominal_coverage": 0.9,
+    "calibration_runs": 398,
+    "targets": {
+      "forcing": {
+        "half_width": 0.3260316848754883,
+        "id_test_coverage": 0.9275,
+        "ood_test_coverage": 0.7746062992125984,
+        "id_mean_interval_width": 0.6520633697509766,
+        "ood_mean_interval_width": 0.6520633697509766
+      },
+      "heating": {
+        "half_width": 0.0005682029295712709,
+        "id_test_coverage": 0.9275,
+        "ood_test_coverage": 0.7293307086614174,
+        "id_mean_interval_width": 0.0011364058591425419,
+        "ood_mean_interval_width": 0.0011364058591425419
+      },
+      "lifetime": {
+        "half_width": 0.08376312255859375,
+        "id_test_coverage": 0.91,
+        "ood_test_coverage": 0.7962598425196851,
+        "id_mean_interval_width": 0.1675262451171875,
+        "ood_mean_interval_width": 0.1675262451171875
+      },
+      "effective_radius": {
+        "half_width": 32.433807373046875,
+        "id_test_coverage": 0.9,
+        "ood_test_coverage": 0.9389763779527559,
+        "id_mean_interval_width": 64.86761474609375,
+        "ood_mean_interval_width": 64.86761474609375
+      }
+    },
+    "ood_coverage_below_nominal": true
+  },
+  "scalar_targets": {
+    "forcing": {
+      "id_rmse": 0.19519653916358948,
+      "ood_rmse": 0.374487042427063,
+      "id_normalized_rmse": 0.06707257032394409,
+      "ood_normalized_rmse": 0.1286795437335968,
+      "ensemble_sd_coverage_id_diagnostic": 0.6875,
+      "ensemble_sd_coverage_ood_diagnostic": 0.6427165354330708,
+      "gbm_id_rmse": 0.23713091190345964,
+      "gbm_ood_rmse": 0.8665764619910368
+    },
+    "heating": {
+      "id_rmse": 0.00037496467120945454,
+      "ood_rmse": 0.0008809843566268682,
+      "id_normalized_rmse": 0.056118443608284,
+      "ood_normalized_rmse": 0.13185107707977295,
+      "ensemble_sd_coverage_id_diagnostic": 0.7875,
+      "ensemble_sd_coverage_ood_diagnostic": 0.6899606299212598,
+      "gbm_id_rmse": 0.0008921097548988046,
+      "gbm_ood_rmse": 0.0025449977546660235
+    },
+    "lifetime": {
+      "id_rmse": 0.05313759669661522,
+      "ood_rmse": 0.07002883404493332,
+      "id_normalized_rmse": 0.13592061400413513,
+      "ood_normalized_rmse": 0.17912673950195312,
+      "ensemble_sd_coverage_id_diagnostic": 0.41,
+      "ensemble_sd_coverage_ood_diagnostic": 0.43208661417322836,
+      "gbm_id_rmse": 0.055157567267190705,
+      "gbm_ood_rmse": 0.18323721760089626
+    },
+    "effective_radius": {
+      "id_rmse": 18.650733947753906,
+      "ood_rmse": 16.564193725585938,
+      "id_normalized_rmse": 0.2230544537305832,
+      "ood_normalized_rmse": 0.19810038805007935,
+      "ensemble_sd_coverage_id_diagnostic": 0.3025,
+      "ensemble_sd_coverage_ood_diagnostic": 0.4005905511811024,
+      "gbm_id_rmse": 6.538199151659328,
+      "gbm_ood_rmse": 16.59828404793582
+    }
+  },
+  "field": {
+    "fno_rmse_kg_per_cell": 23072582.0,
+    "cnn_rmse_kg_per_cell": 54048316.0,
+    "fno_normalized_rmse": 0.192951116224826,
+    "cnn_normalized_rmse": 0.45199461864615426,
+    "test_field_total_mass_rmse_kg": 2864436736.0
+  },
+  "model_comparison_normalized_rmse": {
+    "FNO field": 0.192951116224826,
+    "CNN field": 0.45199461864615426,
+    "MLP scalar": 0.1377277374267578,
+    "GBM scalar": 0.11234525549356163
+  },
+  "benchmark": {
+    "scenario_years": 3,
+    "random_seed": 2125,
+    "surrogate": {
+      "type": "single query includes scalar ensemble and FNO; sweeps batch the scalar ensemble",
+      "single_query_mean_ms": 1.544917000719579,
+      "scalar_ensemble_single_query_mean_ms": 0.6637660002161283,
+      "batch_repeats": 5,
+      "single_query_repeats": 100,
+      "batches": [
+        {
+          "scenarios": 1,
+          "mean_seconds": 0.0006637660002161283,
+          "scenarios_per_second": 1506.55502040537
+        },
+        {
+          "scenarios": 100,
+          "mean_seconds": 0.0010120600025402382,
+          "scenarios_per_second": 98808.37079718911
+        },
+        {
+          "scenarios": 1000,
+          "mean_seconds": 0.003461460000835359,
+          "scenarios_per_second": 288895.43711574556
+        },
+        {
+          "scenarios": 10000,
+          "mean_seconds": 0.027977560003637336,
+          "scenarios_per_second": 357429.31115865393
+        }
+      ],
+      "sweep_10000_measured_seconds": 0.027977560003637336
+    },
+    "simulator": {
+      "sequential_scenario_runs": 20,
+      "sequential_mean_seconds_per_scenario": 0.11298196499919869,
+      "multiprocessing_scenario_runs": 20,
+      "multiprocessing_workers": 2,
+      "multiprocessing_wall_seconds": 1.8280077999952482,
+      "multiprocessing_mean_seconds_per_scenario": 0.09140038999976241,
+      "sweep_10000_extrapolated_seconds": 914.0038999976241,
+      "extrapolation_note": "Linear extrapolation from 20 measured runs using 2 multiprocessing workers; not a 10,000-run execution."
+    },
+    "speedups": {
+      "single_query": 73.13141414495074,
+      "sweep_10000_extrapolated": 32669.1784372474
+    },
+    "amortization": {
+      "profile": "full",
+      "dataset_runs": 5000,
+      "dataset_quick_mode": false,
+      "training_quick_mode": false,
+      "dataset_generation_seconds": 254.3445068000001,
+      "training_seconds_including_all_ensemble_members": 142.34878830000525,
+      "one_time_dataset_plus_training_seconds": 396.69329510000534,
+      "break_even_query_count": 3560,
+      "break_even_definition": "Minimum integer N satisfying one_time_cost + N*surrogate_time < N*simulator_time; null means there is no break-even.",
+      "single_query_cost_basis": "Combined scalar ensemble and FNO inference, measured as the single-query workload above."
+    }
+  },
+  "accuracy_vs_training_size": {
+    "training_runs": [
+      697,
+      1394,
+      2788
+    ],
+    "gbm_test_normalized_rmse": [
+      0.20963989924934848,
+      0.1626597894262025,
+      0.151984167952513
+    ]
+  },
+  "validation": {
+    "mass_balance_relative_error": 0.0,
+    "tropical_20_km_lifetime_years": 1.8930593693146378,
+    "forcing_per_tg_low_rate": -0.2986770310084721,
+    "forcing_per_tg_high_rate": -0.26054812140591693,
+    "rate_low_tg_yr": 10.0,
+    "rate_high_tg_yr": 50.0,
+    "effective_radius_low_rate_nm": 255.12547175792685,
+    "effective_radius_high_rate_nm": 389.05679000671216,
+    "silica_to_calcite_equal_burden_power_ratio": 9.999905492233243,
+    "silica_to_calcite_equal_burden_rate_ratio": 9.99990549223324,
+    "silica_to_calcite_equal_burden_peak_rate_ratio": 9.999836867817896,
+    "silica_to_calcite_equal_burden_global_grid_rate_ratio": 9.99990549223324,
+    "reference_scenario_silica_to_calcite_power_ratio": 9.84676614951417,
+    "reference_scenario_silica_to_calcite_rate_ratio": 9.846766149514174,
+    "reference_scenario_silica_to_calcite_peak_rate_ratio": 9.965603137052836,
+    "reference_scenario_silica_to_calcite_global_grid_rate_ratio": 9.846766149514174,
+    "reference_scenarios": {
+      "silica": {
+        "burden_tg": 14.298143221622247,
+        "effective_radius_nm": 237.4989891724278,
+        "absorbed_ir_power_w_m2": 0.00529905020388077,
+        "heating_rate_k_day": 0.0004983975052936748,
+        "global_grid_mean_heating_rate_k_day": 0.0003944275356913866,
+        "peak_heating_rate_k_day": 0.0030260045368963365
+      },
+      "calcite": {
+        "burden_tg": 14.221416221404374,
+        "effective_radius_nm": 225.0608003091241,
+        "absorbed_ir_power_w_m2": 0.0005381513202831795,
+        "heating_rate_k_day": 5.061534901164125e-05,
+        "global_grid_mean_heating_rate_k_day": 4.005655559422898e-05,
+        "peak_heating_rate_k_day": 0.00030364489687989196
+      }
+    },
+    "coarse_fine_forcing_absolute_difference_w_m2": 0.06891894604140214,
+    "mid_stratosphere_mass_weighted_mean_altitude_km": 22.221232665541613,
+    "bottom_boundary_altitude_km": 15.0
+  }
+}

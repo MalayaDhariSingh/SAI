@@ -1,0 +1,15 @@
+{
+  "nominal_coverage": 0.9,
+  "target_names": [
+    "forcing",
+    "heating",
+    "lifetime",
+    "effective_radius"
+  ],
+  "half_widths": [
+    0.3260316848754883,
+    0.0005682029295712709,
+    0.08376312255859375,
+    32.433807373046875
+  ]
+}

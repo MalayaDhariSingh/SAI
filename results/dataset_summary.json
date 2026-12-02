@@ -1,0 +1,15 @@
+{
+  "runs": 5000,
+  "splits": {
+    "train": 2788,
+    "val": 398,
+    "calibration": 398,
+    "test": 400,
+    "ood": 1016
+  },
+  "workers": 4,
+  "seed": 2025,
+  "n_years": 3,
+  "quick_mode": false,
+  "elapsed_seconds": 254.3445068000001
+}

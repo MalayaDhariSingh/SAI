@@ -1,0 +1,24 @@
+seed: 2025
+grid:
+  latitude_bins: 36
+  altitude_bins: 20
+  size_bins: 8
+  latitude_range_deg: [-90, 90]
+  altitude_range_km: [15, 35]
+  radius_range_nm: [20, 1000]
+dataset:
+  full_runs: 5000
+  quick_runs: 500
+  ood_rate_threshold_tg_yr: 42
+  ood_absolute_latitude_threshold_deg: 50
+optimization:
+  heating_limit_w_m2: 0.00005
+materials:
+  silica:
+    density_kg_m3: 2200
+    refractive_index: 1.46
+    infrared_heating_proxy_relative: 1.0
+  calcite:
+    density_kg_m3: 2710
+    refractive_index: 1.6
+    infrared_heating_proxy_relative: 0.1

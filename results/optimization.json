@@ -1,0 +1,443 @@
+{
+  "heating_limit_w_m2": 0.002,
+  "method": "Optuna TPE candidate-pool search",
+  "materials": {
+    "silica": {
+      "candidate_pool_size": 512,
+      "bayesian_evaluations": 72,
+      "feasible_pool_fraction": 0.291015625,
+      "has_feasible_candidates": true,
+      "top_candidates": [
+        {
+          "config": {
+            "latitude_deg": 4.512491813187523,
+            "altitude_km": 20.016941733683584,
+            "rate_tg_yr": 1.0946477776417278,
+            "material": "silica",
+            "radius_nm": 239.69511313129865,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.6635953783988953,
+          "predicted_forcing_std_w_m2": 0.03796893358230591,
+          "predicted_mean_heating_power_w_m2": 0.0013307826593518257,
+          "predicted_lifetime_years": 2.71823787689209,
+          "predicted_cooling_per_tg": 0.6062181753372055,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.5057484941325862,
+          "verified_mean_heating_power_w_m2": 0.0011348899563708578,
+          "verified_lifetime_years": 2.7756739065927674,
+          "verified_cooling_per_tg": 0.46201938601853615,
+          "forcing_absolute_disagreement_w_m2": 0.1578468842663091
+        },
+        {
+          "config": {
+            "latitude_deg": 30.131189481031754,
+            "altitude_km": 23.557728598756853,
+            "rate_tg_yr": 1.285963376120758,
+            "material": "silica",
+            "radius_nm": 231.10944881733522,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.748997688293457,
+          "predicted_forcing_std_w_m2": 0.08666288107633591,
+          "predicted_mean_heating_power_w_m2": 0.001138610066846013,
+          "predicted_lifetime_years": 2.802159070968628,
+          "predicted_cooling_per_tg": 0.5824409172156102,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.6165584083765254,
+          "verified_mean_heating_power_w_m2": 0.0010789109237290954,
+          "verified_lifetime_years": 2.798800293484033,
+          "verified_cooling_per_tg": 0.47945254104859336,
+          "forcing_absolute_disagreement_w_m2": 0.1324392799169316
+        },
+        {
+          "config": {
+            "latitude_deg": 50.148440858366556,
+            "altitude_km": 28.671010098444107,
+            "rate_tg_yr": 1.6512673992659463,
+            "material": "silica",
+            "radius_nm": 259.08515818449746,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.9506264925003052,
+          "predicted_forcing_std_w_m2": 0.18068872392177582,
+          "predicted_mean_heating_power_w_m2": 0.0009420150890946388,
+          "predicted_lifetime_years": 2.791454792022705,
+          "predicted_cooling_per_tg": 0.5756950648470964,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.8403890232639086,
+          "verified_mean_heating_power_w_m2": 0.0009481524841773002,
+          "verified_lifetime_years": 2.7489652341965005,
+          "verified_cooling_per_tg": 0.5089357566421373,
+          "forcing_absolute_disagreement_w_m2": 0.11023746923639655
+        },
+        {
+          "config": {
+            "latitude_deg": -55.616925958046345,
+            "altitude_km": 24.89099763869449,
+            "rate_tg_yr": 1.2154468823320517,
+            "material": "silica",
+            "radius_nm": 251.7039536226578,
+            "start_month": 6
+          },
+          "predicted_forcing_w_m2": -0.6887882947921753,
+          "predicted_forcing_std_w_m2": 0.13197939097881317,
+          "predicted_mean_heating_power_w_m2": 0.0014233429683372378,
+          "predicted_lifetime_years": 2.3341047763824463,
+          "predicted_cooling_per_tg": 0.5666955132342864,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.5087219925046073,
+          "verified_mean_heating_power_w_m2": 0.001107903512005169,
+          "verified_lifetime_years": 2.235083601460153,
+          "verified_cooling_per_tg": 0.41854728487067516,
+          "forcing_absolute_disagreement_w_m2": 0.18006630228756804
+        },
+        {
+          "config": {
+            "latitude_deg": -41.33922847655704,
+            "altitude_km": 23.20255958359055,
+            "rate_tg_yr": 1.5474639171641247,
+            "material": "silica",
+            "radius_nm": 228.19167830025785,
+            "start_month": 4
+          },
+          "predicted_forcing_w_m2": -0.8646581768989563,
+          "predicted_forcing_std_w_m2": 0.10748183727264404,
+          "predicted_mean_heating_power_w_m2": 0.0016759082209318876,
+          "predicted_lifetime_years": 2.52345609664917,
+          "predicted_cooling_per_tg": 0.5587582154959224,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.6834849472433184,
+          "verified_mean_heating_power_w_m2": 0.0015358055212656063,
+          "verified_lifetime_years": 2.5596522590274757,
+          "verified_cooling_per_tg": 0.441680700701487,
+          "forcing_absolute_disagreement_w_m2": 0.18117322965563787
+        }
+      ]
+    },
+    "calcite": {
+      "candidate_pool_size": 512,
+      "bayesian_evaluations": 72,
+      "feasible_pool_fraction": 0.8671875,
+      "has_feasible_candidates": true,
+      "top_candidates": [
+        {
+          "config": {
+            "latitude_deg": 16.571612627496037,
+            "altitude_km": 21.656929351674343,
+            "rate_tg_yr": 1.4653766760181486,
+            "material": "calcite",
+            "radius_nm": 210.99017884416128,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.9051182866096497,
+          "predicted_forcing_std_w_m2": 0.03895062580704689,
+          "predicted_mean_heating_power_w_m2": 0.00030387163860723376,
+          "predicted_lifetime_years": 2.7866549491882324,
+          "predicted_cooling_per_tg": 0.6176693688541006,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.7448525551785773,
+          "verified_mean_heating_power_w_m2": 0.00014287484461397056,
+          "verified_lifetime_years": 2.7878773669196746,
+          "verified_cooling_per_tg": 0.5083010855628989,
+          "forcing_absolute_disagreement_w_m2": 0.16026573143107237
+        },
+        {
+          "config": {
+            "latitude_deg": -26.488533487468054,
+            "altitude_km": 27.600172628675868,
+            "rate_tg_yr": 1.082588531092062,
+            "material": "calcite",
+            "radius_nm": 243.3919586524984,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.6638756990432739,
+          "predicted_forcing_std_w_m2": 0.06922105699777603,
+          "predicted_mean_heating_power_w_m2": 0.00015096599236130714,
+          "predicted_lifetime_years": 2.872594118118286,
+          "predicted_cooling_per_tg": 0.6132299391474144,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.5551484677574263,
+          "verified_mean_heating_power_w_m2": 2.5386765806412533e-05,
+          "verified_lifetime_years": 2.8313843307089166,
+          "verified_cooling_per_tg": 0.512797292612568,
+          "forcing_absolute_disagreement_w_m2": 0.1087272312858476
+        },
+        {
+          "config": {
+            "latitude_deg": 1.081812309816442,
+            "altitude_km": 25.10542074061606,
+            "rate_tg_yr": 1.073507620661181,
+            "material": "calcite",
+            "radius_nm": 204.34906871544584,
+            "start_month": 1
+          },
+          "predicted_forcing_w_m2": -0.6408067941665649,
+          "predicted_forcing_std_w_m2": 0.05942268669605255,
+          "predicted_mean_heating_power_w_m2": 8.667093061376363e-05,
+          "predicted_lifetime_years": 2.892714262008667,
+          "predicted_cooling_per_tg": 0.596928034634619,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.5702645798921037,
+          "verified_mean_heating_power_w_m2": 4.559202293518826e-05,
+          "verified_lifetime_years": 2.9148685347695515,
+          "verified_cooling_per_tg": 0.5312161450152292,
+          "forcing_absolute_disagreement_w_m2": 0.07054221427446128
+        },
+        {
+          "config": {
+            "latitude_deg": -9.2337765595586,
+            "altitude_km": 19.820906439103613,
+            "rate_tg_yr": 1.5867525506949276,
+            "material": "calcite",
+            "radius_nm": 175.40093924312023,
+            "start_month": 2
+          },
+          "predicted_forcing_w_m2": -0.9153238534927368,
+          "predicted_forcing_std_w_m2": 0.04245766997337341,
+          "predicted_mean_heating_power_w_m2": 0.0003723039699252695,
+          "predicted_lifetime_years": 2.73638916015625,
+          "predicted_cooling_per_tg": 0.5768535573438123,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.7891581542650182,
+          "verified_mean_heating_power_w_m2": 0.0001714894390682735,
+          "verified_lifetime_years": 2.7226493954510222,
+          "verified_cooling_per_tg": 0.49734166421815534,
+          "forcing_absolute_disagreement_w_m2": 0.1261656992277186
+        },
+        {
+          "config": {
+            "latitude_deg": -1.0688474136749946,
+            "altitude_km": 19.52222344431869,
+            "rate_tg_yr": 1.3904252968146855,
+            "material": "calcite",
+            "radius_nm": 192.26273700154692,
+            "start_month": 4
+          },
+          "predicted_forcing_w_m2": -0.7459360361099243,
+          "predicted_forcing_std_w_m2": 0.024929214268922806,
+          "predicted_mean_heating_power_w_m2": 0.00034240720560774207,
+          "predicted_lifetime_years": 2.5482327938079834,
+          "predicted_cooling_per_tg": 0.536480483934508,
+          "predicted_constraint_satisfied": true,
+          "verified_forcing_w_m2": -0.6561261758382887,
+          "verified_mean_heating_power_w_m2": 0.00014400883087915397,
+          "verified_lifetime_years": 2.5663910299056534,
+          "verified_cooling_per_tg": 0.4718888367044264,
+          "forcing_absolute_disagreement_w_m2": 0.08980986027163562
+        }
+      ]
+    }
+  },
+  "predicted_pareto_front": [
+    {
+      "material": "silica",
+      "config": {
+        "latitude_deg": 4.512491813187523,
+        "altitude_km": 20.016941733683584,
+        "rate_tg_yr": 1.0946477776417278,
+        "material": "silica",
+        "radius_nm": 239.69511313129865,
+        "start_month": 2
+      },
+      "predicted_cooling_per_tg": 0.6062181753372055,
+      "predicted_heating": 0.0013307826593518257
+    },
+    {
+      "material": "silica",
+      "config": {
+        "latitude_deg": -0.9353965367874366,
+        "altitude_km": 29.521085432171393,
+        "rate_tg_yr": 1.0307869905239775,
+        "material": "silica",
+        "radius_nm": 236.37581099950816,
+        "start_month": 3
+      },
+      "predicted_cooling_per_tg": 0.5307022152588273,
+      "predicted_heating": 1.2106262147426605e-05
+    },
+    {
+      "material": "silica",
+      "config": {
+        "latitude_deg": 30.131189481031754,
+        "altitude_km": 23.557728598756853,
+        "rate_tg_yr": 1.285963376120758,
+        "material": "silica",
+        "radius_nm": 231.10944881733522,
+        "start_month": 2
+      },
+      "predicted_cooling_per_tg": 0.5824409172156102,
+      "predicted_heating": 0.001138610066846013
+    },
+    {
+      "material": "silica",
+      "config": {
+        "latitude_deg": -29.425039466130087,
+        "altitude_km": 29.60592356626952,
+        "rate_tg_yr": 1.4395972519394034,
+        "material": "silica",
+        "radius_nm": 232.58903659574094,
+        "start_month": 4
+      },
+      "predicted_cooling_per_tg": 0.5569422101650161,
+      "predicted_heating": 0.00033651842386461794
+    },
+    {
+      "material": "silica",
+      "config": {
+        "latitude_deg": 50.148440858366556,
+        "altitude_km": 28.671010098444107,
+        "rate_tg_yr": 1.6512673992659463,
+        "material": "silica",
+        "radius_nm": 259.08515818449746,
+        "start_month": 2
+      },
+      "predicted_cooling_per_tg": 0.5756950648470964,
+      "predicted_heating": 0.0009420150890946388
+    },
+    {
+      "material": "calcite",
+      "config": {
+        "latitude_deg": -2.181432807438,
+        "altitude_km": 29.433907348944846,
+        "rate_tg_yr": 1.3243265332382583,
+        "material": "calcite",
+        "radius_nm": 159.90717827419957,
+        "start_month": 1
+      },
+      "predicted_cooling_per_tg": 0.5164415080401846,
+      "predicted_heating": 0.0
+    },
+    {
+      "material": "calcite",
+      "config": {
+        "latitude_deg": 16.571612627496037,
+        "altitude_km": 21.656929351674343,
+        "rate_tg_yr": 1.4653766760181486,
+        "material": "calcite",
+        "radius_nm": 210.99017884416128,
+        "start_month": 2
+      },
+      "predicted_cooling_per_tg": 0.6176693688541006,
+      "predicted_heating": 0.00030387163860723376
+    },
+    {
+      "material": "calcite",
+      "config": {
+        "latitude_deg": 1.081812309816442,
+        "altitude_km": 25.10542074061606,
+        "rate_tg_yr": 1.073507620661181,
+        "material": "calcite",
+        "radius_nm": 204.34906871544584,
+        "start_month": 1
+      },
+      "predicted_cooling_per_tg": 0.596928034634619,
+      "predicted_heating": 8.667093061376363e-05
+    },
+    {
+      "material": "calcite",
+      "config": {
+        "latitude_deg": -26.488533487468054,
+        "altitude_km": 27.600172628675868,
+        "rate_tg_yr": 1.082588531092062,
+        "material": "calcite",
+        "radius_nm": 243.3919586524984,
+        "start_month": 2
+      },
+      "predicted_cooling_per_tg": 0.6132299391474144,
+      "predicted_heating": 0.00015096599236130714
+    }
+  ],
+  "pareto_points": [
+    {
+      "material": "silica",
+      "candidate_index": 140,
+      "predicted_cooling_per_tg": 0.6062181753372055,
+      "predicted_heating": 0.0013307826593518257,
+      "verified_cooling_per_tg": 0.46201938601853615,
+      "verified_heating": 0.0011348899563708578,
+      "verified": true
+    },
+    {
+      "material": "silica",
+      "candidate_index": 216,
+      "predicted_cooling_per_tg": 0.5824409172156102,
+      "predicted_heating": 0.001138610066846013,
+      "verified_cooling_per_tg": 0.47945254104859336,
+      "verified_heating": 0.0010789109237290954,
+      "verified": true
+    },
+    {
+      "material": "silica",
+      "candidate_index": 364,
+      "predicted_cooling_per_tg": 0.5756950648470964,
+      "predicted_heating": 0.0009420150890946388,
+      "verified_cooling_per_tg": 0.5089357566421373,
+      "verified_heating": 0.0009481524841773002,
+      "verified": true
+    },
+    {
+      "material": "silica",
+      "candidate_index": 508,
+      "predicted_cooling_per_tg": 0.5666955132342864,
+      "predicted_heating": 0.0014233429683372378,
+      "verified_cooling_per_tg": 0.41854728487067516,
+      "verified_heating": 0.001107903512005169,
+      "verified": true
+    },
+    {
+      "material": "silica",
+      "candidate_index": 232,
+      "predicted_cooling_per_tg": 0.5587582154959224,
+      "predicted_heating": 0.0016759082209318876,
+      "verified_cooling_per_tg": 0.441680700701487,
+      "verified_heating": 0.0015358055212656063,
+      "verified": true
+    },
+    {
+      "material": "calcite",
+      "candidate_index": 331,
+      "predicted_cooling_per_tg": 0.6176693688541006,
+      "predicted_heating": 0.00030387163860723376,
+      "verified_cooling_per_tg": 0.5083010855628989,
+      "verified_heating": 0.00014287484461397056,
+      "verified": true
+    },
+    {
+      "material": "calcite",
+      "candidate_index": 472,
+      "predicted_cooling_per_tg": 0.6132299391474144,
+      "predicted_heating": 0.00015096599236130714,
+      "verified_cooling_per_tg": 0.512797292612568,
+      "verified_heating": 2.5386765806412533e-05,
+      "verified": true
+    },
+    {
+      "material": "calcite",
+      "candidate_index": 382,
+      "predicted_cooling_per_tg": 0.596928034634619,
+      "predicted_heating": 8.667093061376363e-05,
+      "verified_cooling_per_tg": 0.5312161450152292,
+      "verified_heating": 4.559202293518826e-05,
+      "verified": true
+    },
+    {
+      "material": "calcite",
+      "candidate_index": 335,
+      "predicted_cooling_per_tg": 0.5768535573438123,
+      "predicted_heating": 0.0003723039699252695,
+      "verified_cooling_per_tg": 0.49734166421815534,
+      "verified_heating": 0.0001714894390682735,
+      "verified": true
+    },
+    {
+      "material": "calcite",
+      "candidate_index": 250,
+      "predicted_cooling_per_tg": 0.536480483934508,
+      "predicted_heating": 0.00034240720560774207,
+      "verified_cooling_per_tg": 0.4718888367044264,
+      "verified_heating": 0.00014400883087915397,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "nominal_coverage": 0.9,
+  "calibration_runs": 398,
+  "targets": {
+    "forcing": {
+      "half_width": 0.3260316848754883,
+      "id_test_coverage": 0.9275,
+      "ood_test_coverage": 0.7746062992125984,
+      "id_mean_interval_width": 0.6520633697509766,
+      "ood_mean_interval_width": 0.6520633697509766
+    },
+    "heating": {
+      "half_width": 0.0005682029295712709,
+      "id_test_coverage": 0.9275,
+      "ood_test_coverage": 0.7293307086614174,
+      "id_mean_interval_width": 0.0011364058591425419,
+      "ood_mean_interval_width": 0.0011364058591425419
+    },
+    "lifetime": {
+      "half_width": 0.08376312255859375,
+      "id_test_coverage": 0.91,
+      "ood_test_coverage": 0.7962598425196851,
+      "id_mean_interval_width": 0.1675262451171875,
+      "ood_mean_interval_width": 0.1675262451171875
+    },
+    "effective_radius": {
+      "half_width": 32.433807373046875,
+      "id_test_coverage": 0.9,
+      "ood_test_coverage": 0.9389763779527559,
+      "id_mean_interval_width": 64.86761474609375,
+      "ood_mean_interval_width": 64.86761474609375
+    }
+  },
+  "coverage_curve": {
+    "id": {
+      "nominal": [
+        0.1,
+        0.2,
+        0.30000000000000004,
+        0.4,
+        0.5,
+        0.6,
+        0.7000000000000001,
+        0.8,
+        0.9
+      ],
+      "empirical": [
+        0.128125,
+        0.22125,
+        0.326875,
+        0.41875,
+        0.5181250000000001,
+        0.61125,
+        0.703125,
+        0.811875,
+        0.91625
+      ]
+    },
+    "ood": {
+      "nominal": [
+        0.1,
+        0.2,
+        0.30000000000000004,
+        0.4,
+        0.5,
+        0.6,
+        0.7000000000000001,
+        0.8,
+        0.9
+      ],
+      "empirical": [
+        0.07455708661417323,
+        0.1419783464566929,
+        0.22367125984251968,
+        0.2913385826771654,
+        0.3673720472440945,
+        0.4448818897637795,
+        0.5445374015748031,
+        0.6628937007874016,
+        0.8097933070866142
+      ]
+    }
+  },
+  "ood_coverage_below_nominal": true
+}

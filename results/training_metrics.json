@@ -1,0 +1,27 @@
+{
+  "train_runs": 2788,
+  "validation_runs": 398,
+  "calibration_runs": 398,
+  "test_runs": 400,
+  "ood_runs": 1016,
+  "quick_mode": false,
+  "scalar_ensemble_epochs": 45,
+  "field_epochs": 25,
+  "gbm_test_rmse_by_target": [
+    0.23713091190345953,
+    0.0008921097548988049,
+    0.055157567267190726,
+    6.53819915165933
+  ],
+  "gbm_ood_rmse_by_target": [
+    0.8665764619910372,
+    0.002544997754666024,
+    0.1832372176008962,
+    16.598284047935824
+  ],
+  "field_rmse_kg_by_cell": {
+    "fno": 23072582.0,
+    "cnn": 54048316.0
+  },
+  "elapsed_seconds": 142.34878830000525
+}
